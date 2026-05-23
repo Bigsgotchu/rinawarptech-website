@@ -1,0 +1,10 @@
+/music-video-creator /products/ 301
+/music-video-creator.html /products/ 301
+/old-pricing /pricing/ 301
+/pricing.html /pricing/ 301
+/download.html /download/ 301
+/index.html / 301
+/matter-intelligence.html /matter-intelligence/ 301
+/products.html /products/ 301
+/docs.html /docs/ 301
+/api/* https://api.rinawarptech.com/:splat 307
